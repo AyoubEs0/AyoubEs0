@@ -1,4 +1,6 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjYxMTB5eXEwbzIzYjc1eDc3ZGxqOGRrcWxtdXgxdTRhdXFmYnliNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Cool GIF" width="100%" style="height:400px; display:block;">
+</p>
 
 <!--
 **AyoubEs0/AyoubEs0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
